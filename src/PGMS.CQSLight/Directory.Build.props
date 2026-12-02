@@ -1,9 +1,11 @@
 <Project>
 	<PropertyGroup>
-		<PgmsVersion>5.0.1.1</PgmsVersion>
+		<PgmsVersion>5.0.1.2</PgmsVersion>
 		<Version>$(PgmsVersion)</Version>
 		<AssemblyVersion>$(PgmsVersion)</AssemblyVersion>
 		<FileVersion>$(PgmsVersion)</FileVersion>
+		<NuGetAudit>true</NuGetAudit>
+		<NuGetAuditMode>all</NuGetAuditMode>
 		<PackageVersion>$(Version)</PackageVersion>
 	</PropertyGroup>
 </Project>
